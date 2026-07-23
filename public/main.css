@@ -1,0 +1,402 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: black;
+}
+
+body {
+    font-family: "Pixelify Sans", sans-serif;
+    color: #16a89c;
+    text-align: center;
+    padding: 10px;
+}
+
+.title {
+    color: #3fb3d6;
+    margin-bottom: 200px;
+}
+
+.greeting-gif {
+    width: 180px;
+    image-rendering: pixelated;
+    image-rendering: crisp-edges;
+    margin: 30px auto 0px;
+    display: block;
+
+    animation: float-effect 3s ease-in-out infinite;
+}
+
+
+.book-gif {
+    width: 180px;
+    image-rendering: pixelated;
+    image-rendering: crisp-edges;
+    margin: 30px auto 0px;
+    display: block;
+    margin-bottom: 12%;
+    animation: float-effect -100s ease-in-out infinite;
+}
+
+.date {
+    margin-top: 6%;
+}
+.text {
+    color:#44d4c8;
+    margin-top: 3%;
+}
+
+.greeting {
+    color: #16a89c;
+    font-size: 1.3rem;
+    margin-top: -10%;
+    animation: float-effect 3s ease-in-out infinite;
+}
+
+.music-title {
+    color: #16a89c;
+    font-size: 1.3rem;
+    margin-top: -7%;
+    margin-bottom: 5%;
+    animation: float-effect 3s ease-in-out infinite;
+}
+
+.music-title ul{
+    color: #44d4c8;
+}
+
+.subtext {
+    color: #8fd8d2;
+    font-size: 0.9rem;
+    opacity: 0.8;
+
+}
+
+
+@keyframes float-effect {
+    0% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-8px);
+    }
+
+    100% {
+        transform: translateY(0);
+    }
+}
+
+.window{
+    width:420px;
+    margin:40px auto;
+    border:4px solid #16a89c;
+    box-shadow:8px 8px 0 #064d47;
+}
+
+.window-title{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    background:#16a89c;
+    color:black;
+
+    padding:8px 15px;
+    font-weight:bold;
+}
+
+.window-title *{
+    background:transparent;
+}
+
+.window-buttons{
+    letter-spacing:4px;
+}
+
+
+
+.buttons{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:15px;
+    margin:40px;
+    background:transparent;
+}
+
+.buttons h3{
+    margin-bottom:10px;
+    color:#80fff3;
+}
+
+.buttons a{
+    width:260px;
+
+    padding:12px;
+
+    text-decoration:none;
+
+    color:#6fffe9;
+    background:#1d1d1d;
+
+    border:3px solid #6fffe9;
+
+    box-shadow:5px 5px 0 #083f3b;
+
+    transition:.15s;
+}
+
+.buttons a:hover{
+    background:#16a89c;
+    color:black;
+    transform:translate(4px,4px);
+    box-shadow:1px 1px 0 #083f3b;
+}
+
+.buttons span{
+    background: transparent;
+    color:#ffe66d;
+    margin-right:8px;
+}
+
+
+
+/* ==========================
+   LEAVE A THOUGHT
+========================== */
+
+#thoughts {
+    width: 700px;
+    margin: 100px auto;
+    padding: 30px;
+
+    border: 4px solid #16a89c;
+    background-color: #000000;
+
+    box-shadow: 8px 8px 0 #084c48;
+}
+
+#thoughts h2 {
+    color: #3fb3d6;
+    background: transparent;
+    margin-bottom: 25px;
+}
+
+/* Text Area */
+
+#thoughts textarea {
+    width: 100%;
+    height: 180px;
+
+    padding: 15px;
+
+    resize: none;
+
+    border: 3px solid #16a89c;
+    color: #6fffe9;
+
+    font-family: "Pixelify Sans", sans-serif;
+    font-size: 1rem;
+
+    outline: none;
+}
+
+#thoughts textarea::placeholder {
+    color: #5aaea8;
+}
+
+#thoughts textarea:focus {
+    box-shadow: 0 0 12px #16a89c;
+}
+
+/* Button */
+
+#thoughts button {
+
+    margin-top: 20px;
+    padding: 12px 35px;
+
+    font-family: "Pixelify Sans", sans-serif;
+    font-size: 1rem;
+
+    color: black;
+    background-color: #16a89c;
+
+    border: 3px solid #16a89c;
+
+    cursor: pointer;
+
+    box-shadow: 5px 5px 0 #084c48;
+
+    transition: all .15s ease;
+}
+
+#thoughts button:hover {
+    background-color: #6fffe9;
+    transform: translate(4px, 4px);
+    box-shadow: 1px 1px 0 #084c48;
+}
+
+#thoughts button:active {
+    transform: translate(6px, 6px);
+}
+
+#thoughtList {
+    background: transparent;
+    margin-top: 20px;
+    max-height: 180px;
+    overflow-y: auto;
+    text-align: center;
+    padding: 10px;
+}
+
+.thought-card {
+    margin: 8px auto;
+    color: #ffd54f;
+}
+
+/* ==========================
+   ABOUT / PLAYER PROFILE
+========================== */
+
+#about {
+    width: 700px;
+    margin: 100px auto;
+    padding: 30px;
+
+    background-color: #111;
+    border: 4px solid #16a89c;
+    box-shadow: 8px 8px 0 #084c48;
+
+    text-align: left;
+}
+
+#about h2 {
+    color: #3fb3d6;
+    margin-bottom: 25px;
+    text-align: center;
+    letter-spacing: 2px;
+    background: transparent;
+}
+
+#about p {
+    background: transparent;
+    color: #6fffe9;
+    font-size: 1rem;
+
+    padding: 12px 15px;
+    margin-bottom: 12px;
+    border: 2px solid #16a89c;
+    box-shadow: 4px 4px 0 #084c48;
+}
+
+#about strong {
+    background: transparent;
+    color: #FFD54A;
+}
+
+/* ==========================
+   SCROLLBAR
+========================== */
+
+::-webkit-scrollbar{
+
+    width:10px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#111;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:#16a89c;
+
+}
+
+/* ==========================
+   TABLET
+========================== */
+
+@media(max-width:768px){
+
+    .title{
+
+        margin-bottom:40px;
+
+    }
+
+    .buttons{
+
+        margin-top:20px;
+
+    }
+
+    .window{
+
+        width:95%;
+
+    }
+
+    #thoughts,
+    #about{
+
+        padding:20px;
+
+    }
+
+}
+
+/* ==========================
+   PHONE
+========================== */
+
+@media(max-width:480px){
+
+    body{
+
+        padding:15px;
+
+    }
+
+    .title{
+
+        font-size:1.6rem;
+
+    }
+
+    .greeting{
+
+        font-size:1rem;
+
+    }
+
+    .buttons a{
+
+        max-width:100%;
+
+    }
+
+    #thoughts{
+
+        padding:15px;
+
+    }
+
+    #thoughts textarea{
+
+        min-height:140px;
+
+    }
+
+    #about{
+
+        padding:15px;
+
+    }
+
+}
