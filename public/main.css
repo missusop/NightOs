@@ -50,6 +50,7 @@ body {
     color: #16a89c;
     font-size: 1.3rem;
     margin-top: -10%;
+    margin-bottom: 10px;
     animation: float-effect 3s ease-in-out infinite;
 }
 
@@ -301,6 +302,7 @@ body {
     color: #ffd54f;
     background: transparent;
     line-height: 1.4;
+    white-space: pre-wrap;
 }
 
 .thought-card-time {
@@ -328,18 +330,20 @@ body {
 
 .journal-list {
     text-align: left;
-    padding: 4px 24px 30px;
+    padding: 10px 14px 34px 24px;
+    margin-top: 8px;
     display: flex;
     flex-direction: column;
-    gap: 14px;
-    max-height: 420px;
+    gap: 26px;
+    max-height: 440px;
     overflow-y: auto;
 }
 
 .journal-card {
     border: 2px solid #16a89c;
     background: #0c0c0c;
-    padding: 16px 18px;
+    padding: 18px 20px;
+    margin-right: 6px;
     box-shadow: 4px 4px 0 #084c48;
     animation: fade-in-up .25s ease;
 }
@@ -355,14 +359,15 @@ body {
     color: #8fd8d2;
     background: transparent;
     font-size: 0.75rem;
-    margin-top: 4px;
+    margin-top: 5px;
 }
 
 .journal-card-text {
     color: #44d4c8;
     background: transparent;
-    margin-top: 10px;
-    line-height: 1.5;
+    margin-top: 14px;
+    line-height: 1.65;
+    white-space: pre-wrap;
 }
 
 /* ==========================
@@ -660,12 +665,14 @@ textarea.input-field {
     background: transparent;
     margin-top: 8px;
     line-height: 1.4;
+    white-space: pre-wrap;
 }
 
 .admin-card-footer {
     display: flex;
     justify-content: space-between;
     align-items: center;
+    background: transparent;
 }
 
 .music-card {

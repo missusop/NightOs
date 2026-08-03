@@ -2,33 +2,37 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Leave a Thought</title>
      <link rel = "stylesheet" href="main.css">
     <link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400;700&display=swap" rel="stylesheet">
-    
+
 </head>
 <body>
 <section id="thoughts" class="window">
 
-            <h2>💌 Leave a Thought</h2>
+    <h2>💌 Leave a Thought</h2>
+    <p class="subtext" style="text-align:left; margin-bottom:18px;">&gt; Anonymous. Public. Be kind.</p>
 
-            <textarea
-            id="message"
-            placeholder="Write something here..."
-            rows="5"></textarea>
+    <textarea
+        id="message"
+        class="input-field"
+        placeholder="Write something here..."
+        maxlength="500"
+        rows="5"></textarea>
 
-            <button id="sendBtn">
-            Send
-            </button>
+    <div class="thought-form-footer">
+        <span id="charCount" class="char-count">0 / 500</span>
+        <button id="sendBtn" class="pixel-btn" disabled>Send</button>
+    </div>
 
-            <div id="thoughtList"></div>
+    <div id="thoughtList" class="admin-list"></div>
 
-            <div class="buttons">
-            <a href="index.html">
+    <div class="buttons">
+        <a href="index.html">
             <span>►</span> Back
-            </a>
-            </div>
-    </section>
-    <script type="module" src="script.js"></script>
-    </body>
-    </html>
+        </a>
+    </div>
+</section>
+<script type="module" src="script.js"></script>
+</body>
+</html>
